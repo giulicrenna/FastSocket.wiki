@@ -7,6 +7,7 @@ Introducing FastSocket! 🔥 A powerful library (Still in its infancy) designed 
 Ready to streamline your network programming life? Discover FastSocket today and take your projects to the next level! 💡 Installing it is as simple as running "pip install FastSocket". You can find a usage example in the repo 😉
 The FastSocket library is designed to quickly create TCP and UDP servers and clients with multi-connection handling. The library provides a simple API for setting up and managing network socket connections in Python.
 
+# First Step
 ## Server Example:
 ```python
 from FastSocket.FastSocket import FastSocketServer, SockerConfig, Queue
